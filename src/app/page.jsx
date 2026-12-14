@@ -7,6 +7,8 @@ import WhyChooseUs from '@/components/home/WhyChooseUs'
 import GymGallery from '@/components/home/GymGallery'
 import GymFacilities from '@/components/home/GymFacilities'
 import BMICalculator from '@/components/home/BMICalculator'
+import Contact from '@/components/home/Contact'
+import Location from '@/components/home/Location'
 
 const page = () => {
   return (
@@ -19,6 +21,8 @@ const page = () => {
       <GymGallery/>
       <GymFacilities/>
       <BMICalculator/>
+      {/* <Contact/> */}
+      <Location/>
     </div>
   )
 }
